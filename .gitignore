@@ -1,0 +1,12 @@
+# 构建产物
+dist/
+
+# 运行期杂项
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# 补丁脚本与备份
+_patch*.py
+*.bak*
